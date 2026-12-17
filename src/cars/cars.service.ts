@@ -78,4 +78,8 @@ export class CarsService {
                 message: `Car with ID ${ id } was successfully deleted`
             }
         }
+
+        fillCarsWithSeedData( cars: Car[] ) {
+            this.cars = cars;
+        }
 }
